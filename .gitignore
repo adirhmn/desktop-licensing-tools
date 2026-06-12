@@ -1,0 +1,16 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# C++ compiled output
+*.exe
+*.o
+*.obj
+*.out
+
+# Temporary files
+*.tmp
+.tmp_*
+develop/
